@@ -1,0 +1,13 @@
+version: 2
+
+sources:
+  - name: backend_app
+    database: eco-rune-459817-m9  
+    schema: raw_pay             
+    tables:
+      - name: utenti
+      - name: ordini
+      - name: piani
+      - name: metodi
+      - name: coupon
+      - name: transazioni
